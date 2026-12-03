@@ -24,6 +24,7 @@ body {
   line-height: 1.65;
 }
 [hidden] { display: none !important; }
+iframe#nl-badge-frame { display: none; }
 img { display: block; max-width: 100%; }
 a { color: inherit; }
 h1, h2, h3 { font-family: var(--display); line-height: 1.17; }
